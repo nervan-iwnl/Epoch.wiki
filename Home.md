@@ -1,33 +1,57 @@
-# Epoch
-
-Платформа для алгоритмов, контестов, заданий в формате ШАД, курсов с домашками через git push, CTF и ML-соревнований. Главная цель — учебная: прокачаться во всём программистском, кроме фронтенда.
+**Epoch** — учебная платформа для алгоритмов, контестов, заданий в формате ШАД, курсов с домашками через git push, CTF и ML-соревнований. Архитектура — микросервисы в монорепе с первого дня. Главная цель — разобраться во всём программистском, кроме фронтенда.
 
 ## Сейчас
 
-**Веха 0 — [Фундамент и вход](https://github.com/nervan-iwnl/Epoch/milestone/1).** Первая фича — [0.3 · identity: регистрация и вход по паролю](https://github.com/nervan-iwnl/Epoch/issues/195).
-
-Цель и задачи недели — на странице [[Текущая неделя]].
-
-## Страницы
-
-| Страница | Что там |
+| | |
 | --- | --- |
-| [[Текущая неделя]] | цель недели, задачи по порядку, план на следующие недели |
-| [[Вехи и фичи]] | 11 вех, разбитые на фичи |
-| [[Как работать с задачами]] | веха → фича → задача, метки, доска, ветки и PR |
-| [[Окружение разработки]] | Go, Postgres, buf и остальное на Windows |
-| [[Шпаргалка]] | команды gh, git, Postgres, Go |
+| Веха | [[Веха 0]] · Фундамент и вход · 3 из 28 задач |
+| Неделя | [[Текущая неделя]] · неделя 1, 17–23 сентября |
+| Цель недели | identity поднимается через `pkg/server` с конфигом и JSON-логами, у него своя база с ролями, пароли хэшируются argon2id |
+| В работе | [#2](https://github.com/nervan-iwnl/Epoch/issues/2) монорепа · [#187](https://github.com/nervan-iwnl/Epoch/issues/187) argon2id · [#4](https://github.com/nervan-iwnl/Epoch/issues/4) pkg/server · [#5](https://github.com/nervan-iwnl/Epoch/issues/5) конфиг и логи · [#188](https://github.com/nervan-iwnl/Epoch/issues/188) база identity |
+| Доска | [Текущая неделя](https://github.com/users/nervan-iwnl/projects/4/views/1) · [Роадмап](https://github.com/users/nervan-iwnl/projects/4/views/5) |
 
-## Источник правды — репозиторий
+## Разделы
 
-Вики — рабочий блокнот: план недели, шпаргалки, инструкции. Решения и архитектура живут в `docs/` и меняются через PR.
+### Проект
 
-| Что | Где |
+| Страница | О чём |
 | --- | --- |
-| Цели и правила проекта | [docs/vision.md](https://github.com/nervan-iwnl/Epoch/blob/main/docs/vision.md) |
-| Вехи, демо, сроки | [docs/roadmap.md](https://github.com/nervan-iwnl/Epoch/blob/main/docs/roadmap.md) |
-| Карта знаний и что читать | [docs/learning-map.md](https://github.com/nervan-iwnl/Epoch/blob/main/docs/learning-map.md) |
-| Архитектура и схемы | [docs/architecture/](https://github.com/nervan-iwnl/Epoch/blob/main/docs/architecture/README.md) |
-| Архитектурные решения | [docs/adr/](https://github.com/nervan-iwnl/Epoch/blob/main/docs/adr/README.md) |
-| Журнал | [docs/journal/](https://github.com/nervan-iwnl/Epoch/blob/main/docs/journal/README.md) |
-| Задачи | [issues](https://github.com/nervan-iwnl/Epoch/issues) · [фичи](https://github.com/nervan-iwnl/Epoch/issues?q=is%3Aissue+is%3Aopen+label%3A%D1%84%D0%B8%D1%87%D0%B0) · [доска](https://github.com/users/nervan-iwnl/projects/4) |
+| [[О проекте]] | что строим, две цели, правила, рынок и язык |
+| [[Архитектура]] | сервисы, как они общаются, правила межсервисного взаимодействия |
+| [[Решения]] | ADR и другие принятые решения |
+| [[Глоссарий]] | термины проекта от ADR до Zanzibar |
+
+### План
+
+| Страница | О чём |
+| --- | --- |
+| [[Текущая неделя]] | цель, задачи и дедлайны на две недели |
+| [[Роадмап]] | 11 вех: порядок, демо, сроки |
+| [[Веха 0]] … [[Веха 10]] | фичи и задачи вехи, что читать, схемы |
+| [[Архив недель]] | прошедшие недели: что успел и что нет |
+
+### Как работать
+
+| Страница | О чём |
+| --- | --- |
+| [[Как работать с задачами]] | веха → фича → задача, метки, цикл задачи, шаблон |
+| [[Доска]] | статусы, недели, дедлайны, виды, недельный цикл |
+| [[Как учиться]] | сначала сам, подсказки по уровням, журнал, что читать |
+
+### Разработка
+
+| Страница | О чём |
+| --- | --- |
+| [[Окружение разработки]] | Go, Postgres и инструменты на Windows |
+| [[Шпаргалка GitHub]] | gh, git, ветки и PR |
+| [[Шпаргалка Go]] | тесты, бенчмарки, race |
+| [[Шпаргалка Postgres]] | psql, роли, права |
+| [[Шпаргалка Connect]] | вызвать метод руками через curl и buf |
+
+## Где правда
+
+Вики — навигация, план и рабочие заметки. Если вики и репозиторий расходятся, прав репозиторий:
+
+- решения и архитектура — [`docs/`](https://github.com/nervan-iwnl/Epoch/tree/main/docs), меняются через PR;
+- задачи — [issues](https://github.com/nervan-iwnl/Epoch/issues);
+- статусы и дедлайны — [доска](https://github.com/users/nervan-iwnl/projects/4).

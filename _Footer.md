@@ -1,0 +1,1 @@
+[Репозиторий](https://github.com/nervan-iwnl/Epoch) · [Issues](https://github.com/nervan-iwnl/Epoch/issues) · [Доска](https://github.com/users/nervan-iwnl/projects/4) · [docs/](https://github.com/nervan-iwnl/Epoch/tree/main/docs) — источник правды, вики — навигация и план
